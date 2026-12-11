@@ -1,0 +1,33 @@
+# NetBeans e Ant
+/build/
+/dist/
+/nbproject/private/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.local.properties
+*.pem
+*.key
+/secrets/
+
+# Arquivos temporarios e privados
+*.class
+*.log
+*.tmp
+*.bak
+*.zip
+*.jrprint
+*.db
+*.sqlite
+*.sqlite3
+/evidencias/
+/backups/
+/lib/
+
+# IDE e sistema operacional
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
